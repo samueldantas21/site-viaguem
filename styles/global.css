@@ -25,3 +25,12 @@ body{
     color: var(--text-color-secondary);
     background-color: var(--background-color);
 }
+a{ /*pra nao ter decoracao e ter a cor  herdada*/
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover{/*ppra quando passa o mause em cima ele aparecer a cor*/
+    color: var(--brand-color);
+    text-decoration: underline;
+}

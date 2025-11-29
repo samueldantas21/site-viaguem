@@ -11,7 +11,7 @@ nav ul{
     display: flex;/*pra deixa um do lado do outro*/
     align-items: center;
     gap: 24px;/* serve para definir o espaçamento entre itens em layouts de grade*/
-    
+
     padding-block: 8px;
 }
 nav ul li:last-child img{ /*pega o ultimo filho da nav*/
@@ -19,3 +19,4 @@ nav ul li:last-child img{ /*pega o ultimo filho da nav*/
     width: 40px ;
     height: 40px;
 }
+

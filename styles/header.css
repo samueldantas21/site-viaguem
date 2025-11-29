@@ -1,0 +1,42 @@
+header{
+    padding-block: 32px;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#profile{
+    display: flex;
+    gap: 32px;
+    
+}
+#profile > div{/*pegar a primeria div do profile*/
+    max-width: 384px;
+
+}
+#profile h1{
+    font: var(--text-lg);
+    color:var(--text-color-primary) ;
+    margin-bottom: 8px;
+}
+#profile p{
+    font: var(--text-md);
+}#info {
+    list-style: none;
+    /*pra fazer uma caixa pra cada ;li; ser unica usar os conceitos abaixo */
+    display: flex;/*pra deixa um do lado do outro*/
+    flex-direction: column;/*pra deixa um abaixo do outro mas foi usado  isso pra fazer como se fosse uns blocos*/
+    gap: 16px;
+
+    width: 280px;
+    /*pra mim fazer um espaco em cada li primerio tenho q definir o tamanho da caixa*/
+}
+
+#info li{
+    /*para conseguir fazer os espacamentos das li mas primeiro tenho q fazer o conceito d cima*/
+    display: flex;/*pra organiza os intes em uma unica direcao*/
+    align-items: center;
+    gap: 8px;
+
+}

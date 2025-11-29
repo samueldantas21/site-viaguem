@@ -3,19 +3,19 @@ nav{
     justify-content: space-between;
     align-items: center;
     padding-block: 20px;
+
+   
 }
 nav ul{
     list-style: none;/*tira pos pontnhos da ul*/
     display: flex;/*pra deixa um do lado do outro*/
     align-items: center;
-    gap: 20px;/* serve para definir o espaçamento entre itens em layouts de grade*/
+    gap: 24px;/* serve para definir o espaçamento entre itens em layouts de grade*/
+    
     padding-block: 8px;
 }
 nav ul li:last-child img{ /*pega o ultimo filho da nav*/
 
     width: 40px ;
     height: 40px;
-}
-nav a{
-
 }
